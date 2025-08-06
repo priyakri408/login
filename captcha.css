@@ -1,0 +1,25 @@
+ #captcha{
+ font-weight: bold;
+      font-size: 24px;
+      background: aliceblue;
+      letter-spacing: 3px;
+      padding: 10px 20px;
+      display: inline-block;
+      margin-right: 10px;
+      
+    }
+    .captcha-box {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    .refresh {
+      cursor: pointer;
+      font-size: 20px;
+      color: #007bff;
+    }
+    .error-msg {
+      color: red;
+      margin-bottom: 10px;
+    }
+  
